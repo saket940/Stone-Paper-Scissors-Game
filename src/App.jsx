@@ -134,7 +134,7 @@ const App = () => {
             {playerName} - {playerScore} || Computer - {computerScore}
           </h2>
           <h2 className="mt-2">{playerScore > computerScore ? "🎉 You Win!" : "😢 Computer Wins!"}</h2>
-          <button
+          <button id="start"
             className="mt-4 px-4 py-2 bg-blue-500 text-white rounded"
             onClick={resetGame}
           >
